@@ -1,4 +1,4 @@
- Cognitive behavioral therapy for fear
+** Cognitive behavioral therapy for fear**
 
 Have you ever felt that there is something you are afraid of and feel intimidated every time you try to approach it? In this article, learn about [cognitive behavioral therapy for fear](https://selfexperts.com/archives/2557).
 
@@ -19,22 +19,22 @@ Behavioral therapy that defines fear works to treat the problem gradually so tha
 Forms of cognitive behavioral therapy for fear
 The doctor decides how to apply the optimal cognitive behavioral therapy for the patient according to the case. Here are examples of some forms of treatment:
 
-1. Group therapy
+**1. Group therapy**
 Many doctors follow cognitive behavioral therapy through group therapy that includes the presence of people with the same fears, so that sessions last for hours or several days. Sessions can be conducted inside the airport, for example, for a group of people suffering from fear of flying.
 
-2. Individual therapy
+**2. Individual therapy**
 Individual therapy is based on focusing on the patient alone and working to get rid of the patient's fears. Individual therapy lasts from several months to years sometimes.
 
-3. Family therapy
+**3. Family therapy**
 In the event that the patient's family is a major cause of fear for the patient, a treatment plan can be developed to include all members of the family. Family therapy for fear is common in cases of treating young children.
 
 Challenging thoughts in cognitive behavioral therapy
 Challenging thoughts is one of the methods and parts of cognitive behavioral therapy, so that negative thoughts that lead to fear are identified. Here are the most important steps for that:
 
-Identifying negative thoughts: Determine what the negative thoughts are first and if the thing to fear is really serious.
-Challenging negative thoughts: [The doctor](https://selfexperts.com/) helps the patient to challenge negative thoughts and get rid of harmful and unhelpful beliefs. The step of challenging negative thoughts includes several strategies such as conducting experiments, determining the pros and cons of the situation, and identifying realistic opportunities for real harm that may occur in the event of exposure to the situation.
+**Identifying negative thoughts:** Determine what the negative thoughts are first and if the thing to fear is really serious.
+**Challenging negative thoughts:** [The doctor](https://selfexperts.com/) helps the patient to challenge negative thoughts and get rid of harmful and unhelpful beliefs. The step of challenging negative thoughts includes several strategies such as conducting experiments, determining the pros and cons of the situation, and identifying realistic opportunities for real harm that may occur in the event of exposure to the situation.
 Replacing negative thoughts with realistic thoughts: Negative thoughts are replaced with realistic, correct, and more positive thoughts.
-Is overcoming fear possible?
+**Is overcoming fear possible?**
 One of the most important things that a person should think about includes summarizing the pros and cons of overcoming a person's fears and how this affects his daily life.
 
 A doctor should be consulted in the event that there are any fears that a person cannot control properly. The doctor gives advice regarding relaxation and calmness in the event of exposure to any situation that calls for fear.
